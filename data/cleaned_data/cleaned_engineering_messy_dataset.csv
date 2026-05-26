@@ -1,0 +1,335 @@
+machine_id,machine_type,department,operating_hours,temperature_c,vibration_level,power_consumption_kw,maintenance_required,machine_status,location,failure_risk
+mch-1275,milling,mechanical,1686.23,72.5,4.42,23.31,no,failed,workshop,medium
+mch-1006,milling,civil,1368.07,62.84,3.01,46.41,yes,working,lab,high
+mch-1167,lathe,mechanical,413.18,76.21,3.67,31.82,yes,idle,lab,high
+mch-1228,lathe,mechanical,951.4,76.29,4.84,30.95,no,failed,lab,high
+mch-1482,drill,electrical,688.47,67.19,8.17,20.38,yes,working,lab,high
+mch-1218,drill,mechanical,1512.0,58.69,3.39,28.91,yes,failed,lab,medium
+mch-1180,milling,electrical,1384.86,81.18,6.69,29.63,no,failed,lab,high
+mch-1010,milling,mechanical,1340.33,71.3,4.32,36.69,no,working,lab,medium
+mch-1494,cnc,mechanical,1054.71,53.34,8.17,42.99,yes,failed,plant b,medium
+mch-1137,lathe,mechanical,1674.91,76.15,5.61,27.41,yes,failed,plant b,low
+mch-1172,milling,electrical,1325.65,83.05,4.65,29.35,no,working,lab,medium
+mch-1377,cnc,civil,1148.43,45.61,6.09,43.09,no,working,plant b,high
+mch-1253,milling,mechanical,1487.48,82.96,5.1,35.53,no,working,lab,medium
+mch-1333,drill,mechanical,1503.04,82.89,3.89,20.6,yes,failed,plant b,low
+mch-1009,milling,civil,1129.4,63.13,4.78,43.11,no,working,workshop,medium
+mch-1278,drill,mechanical,886.65,99.68,5.7,20.4,no,idle,lab,low
+mch-1203,cnc,mechanical,711.21,60.38,4.76,28.71,yes,failed,lab,low
+mch-1393,lathe,mechanical,935.05,60.2,2.72,33.52,yes,failed,plant b,medium
+mch-1305,drill,civil,1164.48,62.78,5.44,34.61,no,failed,plant b,high
+mch-1347,cnc,civil,1116.15,58.89,5.52,56.96,yes,failed,lab,high
+mch-1055,milling,mechanical,1012.79,80.22,4.51,41.55,yes,failed,plant b,medium
+mch-1388,drill,electrical,1336.37,61.88,1.56,25.18,no,working,lab,medium
+mch-1408,lathe,mechanical,1354.58,84.51,6.18,34.78,yes,failed,plant b,high
+mch-1153,drill,civil,1084.34,70.22,2.82,28.41,yes,working,plant b,low
+mch-1176,cnc,electrical,1361.33,76.84,3.33,52.01,no,working,workshop,high
+mch-1210,cnc,mechanical,1604.91,104.98,5.44,53.31,yes,idle,plant b,medium
+mch-1289,lathe,electrical,426.54,68.09,3.8,42.87,no,idle,plant b,medium
+mch-1076,cnc,electrical,676.15,61.89,5.81,33.64,yes,failed,lab,high
+mch-1148,drill,electrical,1877.16,90.84,4.82,25.99,no,working,plant b,high
+mch-1446,milling,mechanical,1008.64,73.02,5.15,39.97,no,idle,lab,low
+mch-1073,cnc,mechanical,1177.65,78.75,4.09,54.5,no,working,workshop,medium
+mch-1002,milling,civil,2038.77,79.03,5.4,42.08,yes,working,workshop,low
+mch-1077,cnc,mechanical,1985.01,86.98,2.79,36.2,no,working,plant b,low
+mch-1400,lathe,electrical,1170.87,104.98,2.81,36.32,no,working,lab,medium
+mch-1495,cnc,civil,1093.61,84.74,8.17,33.1,yes,working,lab,low
+mch-1487,cnc,electrical,832.52,74.72,4.72,35.74,no,failed,workshop,high
+mch-1297,drill,mechanical,800.18,85.46,7.2,27.55,yes,idle,plant b,high
+mch-1483,drill,electrical,1614.87,71.29,3.01,34.56,yes,failed,plant b,medium
+mch-1281,milling,mechanical,1386.84,65.62,7.18,36.39,no,idle,plant b,low
+mch-1070,drill,civil,1439.25,71.47,4.21,42.08,yes,failed,workshop,medium
+mch-1173,milling,civil,1083.21,62.81,5.78,34.66,no,idle,workshop,low
+mch-1072,lathe,civil,1738.55,80.71,7.51,27.26,no,working,workshop,medium
+mch-1000,drill,civil,1345.53,67.2,4.12,28.74,yes,failed,lab,high
+mch-1011,drill,electrical,1204.52,75.23,4.06,48.81,yes,idle,plant b,low
+mch-1022,cnc,mechanical,1087.6,83.91,5.46,27.32,yes,failed,workshop,low
+mch-1478,milling,mechanical,991.37,66.39,4.76,23.17,yes,working,plant b,high
+mch-1104,lathe,mechanical,1400.43,70.1,2.82,37.31,no,idle,workshop,medium
+mch-1082,milling,electrical,1754.09,70.88,1.74,34.1,yes,working,workshop,low
+mch-1140,cnc,mechanical,1094.36,89.05,4.37,21.43,no,failed,plant b,low
+mch-1124,drill,electrical,641.73,92.17,3.64,35.91,no,failed,plant b,low
+mch-1101,drill,electrical,1393.14,61.37,5.38,34.76,no,failed,plant b,medium
+mch-1039,milling,electrical,964.65,68.39,3.47,28.94,no,failed,plant b,high
+mch-1046,drill,mechanical,1277.98,76.02,4.78,31.75,no,working,lab,high
+mch-1314,drill,electrical,1185.06,64.05,6.22,28.07,yes,working,plant b,high
+mch-1448,milling,civil,1060.65,74.12,4.54,40.61,yes,working,plant b,low
+mch-1365,cnc,civil,628.65,84.81,3.05,44.98,yes,failed,plant b,low
+mch-1177,milling,electrical,792.39,76.67,5.05,38.46,yes,idle,plant b,low
+mch-1286,drill,electrical,972.11,69.53,4.36,40.3,yes,idle,workshop,high
+mch-1346,lathe,mechanical,614.25,75.6,3.8,25.35,no,failed,plant b,high
+mch-1456,drill,mechanical,1037.43,73.76,3.87,48.6,no,idle,plant b,low
+mch-1069,lathe,civil,516.61,70.76,4.12,42.44,no,failed,lab,low
+mch-1357,milling,civil,1589.22,52.06,5.42,17.85,yes,working,plant b,high
+mch-1423,milling,electrical,1537.7,71.16,5.0,38.91,no,idle,plant b,high
+mch-1334,drill,mechanical,939.42,68.51,1.48,36.07,yes,working,workshop,medium
+mch-1208,lathe,civil,938.74,85.64,4.39,24.54,yes,working,lab,high
+mch-1374,lathe,electrical,1276.85,67.0,3.87,38.36,no,idle,lab,high
+mch-1497,milling,electrical,1030.0,67.4,4.49,38.49,no,failed,workshop,low
+mch-1320,lathe,electrical,1312.38,55.49,3.42,26.33,yes,idle,lab,medium
+mch-1195,drill,civil,1283.15,73.61,3.62,31.94,yes,working,plant b,low
+mch-1492,milling,mechanical,1339.12,72.61,7.03,41.83,yes,idle,plant b,medium
+mch-1450,drill,electrical,1295.34,80.88,3.16,40.78,yes,idle,plant b,low
+mch-1124,drill,electrical,641.73,92.17,3.64,35.91,no,failed,plant b,low
+mch-1086,milling,mechanical,1429.28,86.31,3.73,29.01,no,working,lab,high
+mch-1431,cnc,electrical,1492.46,80.13,5.79,27.99,yes,failed,plant b,medium
+mch-1075,milling,mechanical,1449.55,74.18,4.58,33.61,no,failed,lab,low
+mch-1015,drill,civil,1513.59,61.59,4.86,36.51,no,idle,workshop,medium
+mch-1421,lathe,electrical,1405.08,71.11,1.11,45.92,yes,failed,plant b,medium
+mch-1182,drill,mechanical,925.43,80.06,4.18,41.15,no,working,lab,low
+mch-1473,drill,electrical,1403.03,67.83,4.59,40.58,no,failed,lab,low
+mch-1019,lathe,electrical,1914.49,78.16,4.45,56.96,no,idle,workshop,medium
+mch-1397,milling,mechanical,1215.09,57.59,4.3,33.13,no,working,workshop,low
+mch-1056,drill,electrical,1320.47,80.18,6.38,14.81,yes,idle,workshop,low
+mch-1404,drill,mechanical,1385.44,67.67,6.3,37.11,yes,idle,workshop,medium
+mch-1025,cnc,civil,1117.92,74.59,4.79,20.15,yes,idle,workshop,high
+mch-1261,lathe,mechanical,1504.71,79.78,4.86,51.0,no,idle,lab,high
+mch-1042,drill,electrical,849.07,61.15,3.32,35.48,yes,failed,workshop,low
+mch-1450,drill,electrical,1295.34,80.88,3.16,40.78,yes,idle,plant b,low
+mch-1209,milling,mechanical,716.41,97.46,4.11,36.53,yes,idle,plant b,medium
+mch-1287,cnc,mechanical,1198.99,76.64,4.24,39.31,no,idle,workshop,low
+mch-1414,drill,mechanical,1232.6,78.8,1.68,24.23,no,working,workshop,medium
+mch-1360,lathe,electrical,1505.67,92.74,5.76,15.52,yes,working,lab,high
+mch-1057,milling,mechanical,1694.08,88.08,3.0,49.41,no,idle,lab,medium
+mch-1211,milling,mechanical,1101.11,74.65,5.18,22.55,no,idle,plant b,low
+mch-1024,milling,mechanical,1012.43,77.96,3.47,38.76,no,idle,workshop,low
+mch-1017,cnc,electrical,1176.97,81.06,3.68,38.89,no,idle,plant b,medium
+mch-1245,cnc,electrical,1218.47,75.63,6.92,56.96,yes,failed,lab,high
+mch-1066,lathe,civil,1348.97,92.32,6.65,29.74,no,working,lab,high
+mch-1229,lathe,civil,1476.49,78.8,3.99,30.42,no,failed,plant b,low
+mch-1225,cnc,mechanical,1271.49,93.21,2.99,35.97,no,failed,workshop,high
+mch-1094,drill,electrical,1387.98,70.91,5.15,30.36,yes,idle,lab,high
+mch-1462,lathe,civil,1125.52,73.77,4.27,14.69,yes,failed,plant b,medium
+mch-1023,lathe,mechanical,954.4,57.82,5.52,42.8,yes,working,lab,high
+mch-1375,milling,electrical,1194.04,78.52,6.31,32.58,yes,idle,lab,medium
+mch-1116,cnc,civil,1712.79,45.61,4.12,40.38,yes,working,plant b,high
+mch-1407,milling,civil,1168.79,69.93,4.09,45.69,no,idle,workshop,low
+mch-1016,lathe,mechanical,1129.24,60.74,4.89,38.73,yes,failed,lab,low
+mch-1484,cnc,mechanical,1540.98,64.89,2.32,31.21,no,working,plant b,low
+mch-1370,cnc,electrical,413.18,84.12,5.6,16.34,no,failed,plant b,low
+mch-1274,lathe,civil,961.71,63.58,4.01,32.08,yes,failed,plant b,low
+mch-1060,cnc,mechanical,743.08,96.56,4.97,39.19,yes,working,lab,medium
+mch-1329,lathe,mechanical,1177.27,56.78,4.87,28.99,yes,failed,workshop,high
+mch-1280,drill,electrical,1289.19,69.53,5.18,33.55,no,working,workshop,high
+mch-1411,drill,civil,750.05,81.74,3.26,35.31,no,failed,workshop,low
+mch-1007,lathe,electrical,926.36,76.54,5.23,45.47,no,failed,workshop,high
+mch-1181,drill,mechanical,1010.88,76.41,6.92,40.04,yes,working,plant b,low
+mch-1472,drill,civil,1431.13,73.74,3.69,33.03,no,idle,lab,low
+mch-1108,milling,mechanical,1428.85,91.6,5.59,17.68,yes,working,plant b,low
+mch-1037,milling,electrical,1275.74,74.1,5.48,32.29,no,failed,workshop,high
+mch-1157,cnc,civil,2038.77,82.72,5.63,49.7,no,working,workshop,high
+mch-1488,cnc,mechanical,1226.69,98.64,6.14,31.85,no,idle,plant b,high
+mch-1114,lathe,mechanical,1117.79,66.06,5.37,44.2,yes,idle,plant b,high
+mch-1425,lathe,mechanical,985.18,82.94,2.76,26.47,yes,failed,plant b,high
+mch-1175,milling,electrical,870.19,76.97,5.47,49.18,yes,idle,lab,low
+mch-1204,drill,electrical,1232.96,104.98,2.62,38.64,no,working,plant b,low
+mch-1369,drill,mechanical,1450.82,101.29,3.52,49.74,yes,idle,plant b,medium
+mch-1144,milling,civil,1078.12,82.07,2.98,36.85,no,idle,plant b,low
+mch-1194,milling,mechanical,841.72,84.01,4.19,36.33,no,idle,workshop,medium
+mch-1383,drill,mechanical,1139.76,76.42,3.21,31.24,yes,failed,plant b,medium
+mch-1395,milling,mechanical,1440.56,88.74,4.1,39.78,yes,failed,lab,low
+mch-1376,lathe,mechanical,1392.27,84.51,6.1,39.64,no,failed,lab,high
+mch-1486,drill,mechanical,1166.1,83.32,5.39,21.58,no,idle,workshop,medium
+mch-1238,drill,civil,1443.77,75.58,4.79,38.26,yes,working,plant b,low
+mch-1464,lathe,mechanical,902.65,104.98,3.67,50.72,no,failed,lab,high
+mch-1406,drill,electrical,1075.24,69.07,4.41,38.79,yes,failed,lab,high
+mch-1067,lathe,civil,1141.72,85.75,4.6,22.69,no,working,lab,low
+mch-1188,cnc,civil,1452.16,83.02,1.86,43.98,no,failed,lab,low
+mch-1390,lathe,mechanical,722.61,61.69,4.28,40.41,no,idle,plant b,low
+mch-1311,drill,electrical,1239.88,68.98,4.37,41.86,yes,failed,plant b,high
+mch-1109,lathe,mechanical,1391.39,87.76,6.21,45.71,yes,failed,plant b,low
+mch-1145,drill,electrical,1278.16,84.7,3.21,43.78,no,working,lab,high
+mch-1092,drill,mechanical,1799.1,84.52,4.42,39.4,no,working,workshop,high
+mch-1352,cnc,electrical,1607.06,91.9,4.42,40.13,no,idle,workshop,medium
+mch-1277,drill,mechanical,839.95,71.39,5.56,48.62,no,idle,lab,low
+mch-1165,cnc,electrical,919.05,75.92,4.19,41.31,no,working,plant b,high
+mch-1250,milling,civil,1406.65,69.33,3.91,31.08,no,idle,plant b,medium
+mch-1074,cnc,mechanical,1369.9,45.61,4.13,38.84,yes,failed,lab,low
+mch-1468,milling,electrical,1555.92,64.23,6.5,43.48,no,failed,workshop,high
+mch-1234,milling,electrical,968.84,78.9,4.58,39.21,yes,working,plant b,low
+mch-1498,cnc,electrical,1549.05,77.11,2.84,56.96,yes,working,workshop,high
+mch-1291,lathe,civil,1294.26,84.23,3.84,28.66,yes,failed,plant b,high
+mch-1455,drill,electrical,1366.82,72.24,3.08,26.06,no,failed,plant b,high
+mch-1416,cnc,electrical,1250.9,61.83,5.02,28.62,no,idle,lab,high
+mch-1247,lathe,electrical,929.84,78.95,5.12,39.37,yes,idle,workshop,high
+mch-1265,cnc,mechanical,1341.72,90.1,3.13,31.62,yes,idle,lab,high
+mch-1268,drill,electrical,1194.03,81.93,3.36,44.01,yes,idle,plant b,medium
+mch-1312,cnc,mechanical,1355.96,81.31,3.32,33.61,yes,working,lab,medium
+mch-1398,lathe,mechanical,1273.05,67.91,5.84,44.9,no,idle,plant b,medium
+mch-1009,milling,civil,1129.4,63.13,4.78,43.11,no,working,workshop,medium
+mch-1196,cnc,mechanical,984.51,71.36,3.53,38.6,no,failed,lab,low
+mch-1388,drill,electrical,1336.37,61.88,1.56,25.18,no,working,lab,medium
+mch-1438,cnc,electrical,1245.41,82.32,3.21,41.22,no,failed,workshop,high
+mch-1301,lathe,electrical,1542.92,61.9,8.17,44.71,yes,working,plant b,medium
+mch-1059,lathe,mechanical,1795.84,72.95,5.31,26.73,yes,working,lab,low
+mch-1469,cnc,mechanical,1129.09,57.21,6.37,39.1,yes,idle,workshop,high
+mch-1248,cnc,electrical,1269.28,69.19,5.02,42.16,yes,idle,lab,low
+mch-1111,drill,civil,1337.61,51.75,4.68,14.69,no,failed,plant b,medium
+mch-1089,cnc,mechanical,694.54,82.57,5.56,30.56,yes,working,plant b,medium
+mch-1461,lathe,civil,1015.49,87.28,3.06,37.38,no,idle,lab,low
+mch-1266,drill,mechanical,1249.92,66.43,2.92,44.96,yes,working,plant b,low
+mch-1374,lathe,electrical,1276.85,67.0,3.87,38.36,no,idle,lab,high
+mch-1150,milling,electrical,2038.77,71.78,4.95,19.9,no,failed,workshop,medium
+mch-1396,lathe,electrical,1282.2,69.02,3.61,29.61,no,working,plant b,high
+mch-1198,lathe,civil,998.26,71.8,5.76,22.43,yes,working,lab,low
+mch-1146,drill,mechanical,526.56,85.95,3.77,33.47,no,idle,plant b,medium
+mch-1408,lathe,mechanical,1354.58,84.51,6.18,34.78,yes,failed,plant b,high
+mch-1147,milling,electrical,1402.74,73.39,6.46,29.47,no,idle,lab,high
+mch-1296,drill,mechanical,2038.77,58.51,5.17,23.75,yes,failed,lab,high
+mch-1123,drill,mechanical,1653.24,58.74,4.21,36.23,no,failed,plant b,high
+mch-1096,milling,electrical,1916.96,90.69,4.86,38.06,yes,failed,plant b,low
+mch-1239,milling,mechanical,635.79,82.7,3.95,39.23,no,idle,lab,high
+mch-1321,lathe,mechanical,885.35,68.71,3.38,49.51,no,idle,plant b,medium
+mch-1471,cnc,electrical,1080.33,76.88,1.98,33.06,no,idle,plant b,low
+mch-1122,drill,electrical,502.09,66.26,5.89,28.53,yes,failed,plant b,high
+mch-1183,lathe,electrical,1273.83,84.9,3.66,46.58,yes,idle,plant b,high
+mch-1202,milling,electrical,1883.0,86.09,3.03,43.28,no,working,lab,medium
+mch-1246,cnc,mechanical,692.02,78.29,6.4,38.71,no,working,lab,medium
+mch-1073,cnc,mechanical,1177.65,78.75,4.09,54.5,no,working,workshop,medium
+mch-1310,lathe,electrical,1362.3,76.96,3.16,54.38,no,idle,workshop,medium
+mch-1496,drill,civil,645.97,69.89,4.7,43.44,no,working,plant b,low
+mch-1489,drill,electrical,1549.77,79.21,3.5,46.76,yes,working,plant b,medium
+mch-1129,drill,electrical,1629.74,72.0,3.19,35.81,no,failed,plant b,high
+mch-1437,milling,civil,1509.14,70.42,4.61,30.53,no,failed,workshop,high
+mch-1451,cnc,mechanical,1011.15,80.09,5.4,27.84,no,failed,plant b,medium
+mch-1368,milling,electrical,2038.77,67.78,4.73,37.45,yes,working,plant b,medium
+mch-1294,cnc,mechanical,1473.41,85.43,4.07,35.74,yes,working,workshop,low
+mch-1354,milling,civil,1606.99,75.26,6.28,40.9,no,working,plant b,high
+mch-1112,lathe,mechanical,1396.02,67.96,3.94,38.14,no,idle,plant b,low
+mch-1318,lathe,electrical,1285.07,73.56,4.06,43.86,yes,working,workshop,low
+mch-1341,cnc,civil,1508.59,75.25,5.43,38.93,yes,idle,lab,high
+mch-1104,lathe,mechanical,1400.43,70.1,2.82,37.31,no,idle,workshop,medium
+mch-1373,cnc,mechanical,1498.76,84.32,3.42,19.41,yes,idle,plant b,high
+mch-1233,milling,electrical,547.7,74.05,3.82,27.04,no,idle,plant b,high
+mch-1406,drill,electrical,1075.24,69.07,4.41,38.79,yes,failed,lab,high
+mch-1322,lathe,electrical,564.19,66.75,4.92,39.73,no,failed,plant b,high
+mch-1164,lathe,mechanical,1460.35,64.34,6.46,22.58,no,idle,lab,low
+mch-1197,lathe,electrical,1471.77,82.53,5.62,36.59,no,failed,plant b,high
+mch-1258,milling,electrical,1101.2,88.25,6.25,34.94,no,failed,plant b,low
+mch-1115,milling,electrical,1382.43,73.6,4.29,39.59,yes,working,plant b,high
+mch-1120,drill,civil,1275.06,77.68,4.42,32.25,yes,working,plant b,medium
+mch-1441,milling,civil,1805.07,87.06,2.33,27.18,no,failed,plant b,low
+mch-1348,drill,mechanical,1307.26,69.49,4.66,32.8,yes,idle,workshop,high
+mch-1127,lathe,electrical,498.12,69.47,6.94,39.72,no,working,workshop,high
+mch-1107,drill,civil,1349.19,88.88,4.38,37.62,yes,idle,workshop,low
+mch-1384,milling,mechanical,1286.09,71.26,4.75,35.22,no,idle,plant b,high
+mch-1336,lathe,civil,1585.36,83.13,7.48,41.2,yes,idle,workshop,high
+mch-1133,milling,civil,1353.78,69.1,3.43,35.66,no,failed,workshop,medium
+mch-1377,cnc,civil,1148.43,45.61,6.09,43.09,no,working,plant b,high
+mch-1065,drill,electrical,708.6,70.4,4.19,41.5,yes,idle,plant b,medium
+mch-1242,lathe,mechanical,1458.59,67.83,3.56,46.89,yes,idle,lab,medium
+mch-1186,milling,electrical,1180.36,78.42,3.88,35.17,no,failed,lab,high
+mch-1399,drill,mechanical,1478.43,83.54,4.66,25.71,yes,working,workshop,high
+mch-1159,drill,mechanical,995.92,50.45,3.98,50.93,yes,working,plant b,medium
+mch-1012,cnc,mechanical,790.3,68.5,3.51,34.01,yes,idle,plant b,low
+mch-1035,milling,mechanical,965.9,75.48,3.75,44.89,yes,idle,plant b,medium
+mch-1170,cnc,civil,1011.77,67.79,1.94,36.2,no,idle,workshop,high
+mch-1353,lathe,electrical,1092.17,93.93,3.79,26.09,no,idle,lab,high
+mch-1051,cnc,electrical,566.79,90.24,5.44,38.25,no,failed,plant b,high
+mch-1240,drill,civil,1242.96,66.71,5.53,26.54,no,failed,workshop,low
+mch-1386,milling,electrical,641.6,75.49,5.17,56.96,no,idle,lab,low
+mch-1178,milling,civil,1619.15,70.98,6.4,41.72,yes,idle,plant b,low
+mch-1041,cnc,mechanical,1395.32,75.92,5.92,29.42,no,working,lab,medium
+mch-1206,cnc,mechanical,1026.51,83.75,7.55,35.86,yes,failed,plant b,high
+mch-1282,lathe,mechanical,1485.05,45.61,3.57,42.03,no,failed,plant b,low
+mch-1358,lathe,mechanical,1470.68,89.76,5.51,33.54,no,idle,plant b,low
+mch-1254,milling,mechanical,1268.18,79.77,5.54,28.24,no,idle,plant b,low
+mch-1429,drill,electrical,1139.79,70.06,4.46,49.97,no,idle,lab,low
+mch-1004,cnc,mechanical,1683.54,63.37,4.86,35.63,no,failed,plant b,low
+mch-1256,lathe,electrical,1501.53,77.47,3.79,42.07,yes,working,plant b,low
+mch-1226,drill,electrical,1029.68,72.29,5.08,41.59,no,failed,workshop,high
+mch-1098,drill,electrical,1136.04,88.17,5.36,52.93,no,failed,plant b,low
+mch-1292,milling,civil,1072.74,56.32,5.29,40.97,no,working,plant b,low
+mch-1061,milling,mechanical,859.24,86.72,3.45,21.09,no,idle,lab,medium
+mch-1047,cnc,electrical,812.69,72.26,4.78,23.94,yes,working,lab,low
+mch-1032,lathe,electrical,1439.91,84.4,5.15,25.67,yes,idle,lab,low
+mch-1267,cnc,mechanical,907.21,64.42,3.8,19.67,no,idle,lab,high
+mch-1200,milling,electrical,1333.62,84.8,1.19,34.19,no,working,workshop,medium
+mch-1465,milling,civil,1246.32,69.57,5.05,39.32,no,working,lab,low
+mch-1027,milling,electrical,1140.83,63.22,4.75,50.04,no,idle,plant b,low
+mch-1405,milling,civil,1048.89,67.57,5.05,32.12,yes,working,lab,high
+mch-1260,cnc,electrical,1057.34,64.41,4.26,14.69,no,failed,plant b,medium
+mch-1378,cnc,mechanical,1192.72,73.92,4.78,23.09,yes,failed,plant b,low
+mch-1288,milling,civil,1179.31,70.65,4.6,35.9,yes,working,plant b,high
+mch-1162,drill,electrical,1428.58,53.78,3.15,45.1,yes,working,lab,high
+mch-1391,cnc,civil,1390.99,77.78,3.58,33.9,no,working,lab,high
+mch-1442,cnc,civil,1322.82,71.93,3.88,23.44,no,failed,workshop,medium
+mch-1008,drill,electrical,1499.13,73.41,2.95,30.77,no,failed,workshop,low
+mch-1326,cnc,mechanical,1430.39,68.24,4.63,32.13,no,idle,plant b,low
+mch-1485,lathe,electrical,1062.91,74.33,6.82,45.61,yes,idle,plant b,low
+mch-1064,milling,electrical,1196.63,91.86,5.68,39.45,no,idle,plant b,medium
+mch-1300,lathe,electrical,1103.02,83.1,2.55,29.78,no,failed,workshop,high
+mch-1156,cnc,electrical,1415.43,92.16,7.11,49.17,no,failed,plant b,high
+mch-1040,drill,mechanical,1341.55,85.23,5.02,31.25,yes,idle,plant b,medium
+mch-1379,drill,mechanical,1033.43,74.31,5.6,43.12,yes,failed,workshop,high
+mch-1420,milling,civil,1613.48,69.33,6.32,40.94,yes,idle,plant b,medium
+mch-1409,lathe,mechanical,1558.25,79.25,8.17,32.86,no,failed,workshop,low
+mch-1279,lathe,electrical,1133.28,56.08,6.97,28.91,no,working,plant b,medium
+mch-1453,cnc,mechanical,1152.4,74.03,6.01,40.58,yes,working,workshop,high
+mch-1449,cnc,mechanical,914.9,76.53,2.91,35.54,yes,idle,plant b,medium
+mch-1212,drill,electrical,1065.59,63.12,5.7,34.54,no,working,plant b,high
+mch-1476,lathe,electrical,1425.57,76.74,4.52,47.76,yes,failed,workshop,low
+mch-1194,milling,mechanical,841.72,84.01,4.19,36.33,no,idle,workshop,medium
+mch-1303,drill,electrical,1636.48,90.81,6.17,45.48,no,failed,plant b,medium
+mch-1350,milling,electrical,1142.17,79.49,4.73,33.36,no,idle,workshop,high
+mch-1269,lathe,electrical,1300.09,79.58,8.17,32.81,yes,failed,workshop,low
+mch-1161,cnc,mechanical,1018.48,80.03,4.24,41.15,no,failed,plant b,medium
+mch-1043,lathe,civil,702.27,63.93,6.28,32.26,no,working,lab,medium
+mch-1217,lathe,mechanical,1549.95,75.33,4.45,39.79,yes,failed,plant b,high
+mch-1401,drill,electrical,1216.3,65.78,5.06,34.68,no,working,lab,high
+mch-1309,milling,electrical,1329.69,84.65,6.55,17.34,no,idle,plant b,high
+mch-1259,milling,civil,1170.95,79.22,3.88,39.92,no,idle,workshop,high
+mch-1105,milling,electrical,1143.24,81.23,1.13,28.33,no,idle,plant b,high
+mch-1053,milling,mechanical,807.7,73.28,5.97,33.51,no,failed,lab,medium
+mch-1389,drill,mechanical,1423.21,59.37,6.37,31.52,yes,working,workshop,high
+mch-1419,drill,electrical,1483.62,73.98,4.63,54.63,no,idle,lab,low
+mch-1080,milling,civil,1392.17,73.24,5.16,41.87,no,failed,plant b,low
+mch-1205,drill,electrical,1538.89,95.28,6.06,33.82,no,idle,lab,low
+mch-1430,milling,mechanical,928.19,63.06,4.0,56.96,no,failed,plant b,low
+mch-1263,lathe,electrical,1575.5,72.46,5.4,36.94,no,idle,workshop,medium
+mch-1339,milling,civil,1610.4,85.02,4.65,32.65,no,working,plant b,high
+mch-1495,cnc,civil,1093.61,84.74,8.17,33.1,yes,working,lab,low
+mch-1052,drill,mechanical,1602.93,78.72,4.37,45.41,no,idle,plant b,high
+mch-1345,cnc,mechanical,1039.68,63.09,2.89,42.68,no,working,plant b,high
+mch-1264,lathe,mechanical,1089.91,78.17,4.04,21.36,yes,idle,plant b,low
+mch-1241,milling,civil,1493.49,76.63,4.3,29.0,yes,idle,plant b,medium
+mch-1013,cnc,mechanical,1351.23,84.37,5.59,32.15,no,working,plant b,medium
+mch-1315,cnc,electrical,2038.77,82.33,4.17,40.16,no,failed,lab,high
+mch-1088,drill,electrical,1464.58,88.84,5.43,35.63,yes,working,lab,low
+mch-1387,lathe,mechanical,1110.08,72.69,5.6,31.03,no,working,lab,high
+mch-1166,milling,mechanical,937.34,75.64,5.63,31.23,yes,working,plant b,medium
+mch-1134,drill,mechanical,1196.18,73.37,3.22,40.27,yes,working,plant b,high
+mch-1306,lathe,civil,1132.5,64.78,4.42,37.95,yes,idle,workshop,high
+mch-1243,cnc,electrical,1387.02,90.59,5.23,33.24,no,failed,workshop,high
+mch-1050,lathe,mechanical,1095.06,89.76,5.85,40.42,yes,failed,plant b,medium
+mch-1480,lathe,civil,1806.12,84.62,2.19,32.84,no,idle,plant b,high
+mch-1174,milling,mechanical,829.52,74.48,5.45,41.79,yes,failed,plant b,low
+mch-1445,cnc,civil,1219.09,67.69,5.72,30.99,no,failed,plant b,low
+mch-1463,drill,electrical,1021.53,75.94,8.17,39.66,no,idle,workshop,high
+mch-1475,cnc,electrical,1012.59,66.52,6.86,32.03,no,working,lab,low
+mch-1058,cnc,electrical,1643.83,96.16,3.69,28.86,no,failed,lab,high
+mch-1474,milling,civil,1355.59,75.3,4.07,23.74,no,working,workshop,high
+mch-1048,drill,electrical,731.85,77.11,5.49,56.96,yes,idle,plant b,high
+mch-1235,cnc,electrical,1012.79,63.9,5.75,34.03,no,failed,lab,high
+mch-1313,cnc,electrical,1164.5,59.43,3.94,30.58,yes,working,plant b,high
+mch-1459,milling,mechanical,1302.93,77.59,5.53,32.42,no,failed,plant b,low
+mch-1160,milling,mechanical,696.16,59.56,3.19,37.85,yes,working,plant b,low
+mch-1276,milling,civil,1385.22,80.03,5.15,38.93,yes,failed,plant b,high
+mch-1191,drill,electrical,1224.8,69.92,3.45,38.33,no,idle,workshop,medium
+mch-1385,cnc,civil,574.43,81.33,6.52,35.81,no,idle,plant b,low
+mch-1293,cnc,civil,1006.14,55.26,6.33,22.0,yes,failed,plant b,low
+mch-1413,milling,civil,1936.15,64.41,5.02,36.91,yes,working,lab,low
+mch-1491,milling,mechanical,1463.13,65.92,5.65,30.31,no,working,lab,medium
+mch-1308,cnc,mechanical,1269.15,79.93,4.72,42.62,yes,working,lab,low
+mch-1149,milling,electrical,919.91,98.08,3.79,31.25,yes,idle,lab,medium
+mch-1130,drill,civil,1564.42,55.81,4.3,26.34,yes,failed,plant b,medium
+mch-1099,lathe,mechanical,1247.86,79.39,6.51,31.72,no,working,plant b,high
+mch-1372,lathe,electrical,1134.57,69.84,2.49,33.55,no,idle,plant b,low
+mch-1087,drill,electrical,1203.24,72.25,2.93,37.73,no,idle,plant b,medium
+mch-1458,lathe,mechanical,1670.19,74.7,5.35,40.82,no,failed,plant b,medium
+mch-1330,cnc,civil,1107.66,51.64,1.5,25.63,yes,failed,lab,low
+mch-1214,lathe,civil,769.89,87.69,4.91,37.41,no,failed,lab,high
+mch-1466,milling,mechanical,1133.64,67.31,5.05,27.34,no,failed,lab,high
+mch-1121,milling,mechanical,1441.72,67.86,4.79,50.72,yes,failed,plant b,low
+mch-1270,drill,civil,1180.71,85.29,6.07,38.9,no,failed,workshop,low
+mch-1102,drill,mechanical,1405.19,68.28,3.8,34.42,yes,idle,plant b,high

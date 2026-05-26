@@ -1,0 +1,521 @@
+ Machine ID , Machine Type , Department , Operating Hours , Temperature C , Vibration Level , Power Consumption KW , Maintenance Required , Machine Status , Location , Failure Risk 
+MCH-1275,milling,mech,1686.23,72.5,4.42,23.31, NO , FAILED ,workshop,Medium
+MCH-1093,Milling,Civil,1795.2,,7.23,32.12,n,W,Plant B,medium
+MCH-1006,Milling,C,1368.07,62.84,3.01,46.41,Y,W,lab, HIGH 
+MCH-1167,lathe,Mech,-500.0,76.21,3.67,31.82, YES , IDLE , LAB ,high
+,lathe,Elec,975.61,75.29,3.45,28.26,n,Failed,Workshop, HIGH 
+MCH-1084,drill,civil,1135.96,79.82,4.93,39.83,No, FAILED ,,Low
+MCH-1362,Lathe,M,441.2,71.39,5.47,,No,Working,Plant A,
+MCH-1228,Lathe, MECHANICAL ,951.4,76.29,4.84,30.95, NO ,failed,Lab,High
+MCH-1192, Cnc ,Elec,,78.02,3.87,37.41,yes, WORKING ,plant a,High
+MCH-1482, DRILL ,Elec,688.47,67.19,8.41,20.38,yes,Working, LAB ,high
+MCH-1218,drill,Mechanical,1512.0,58.69,3.39,28.91,y, FAILED , LAB ,medium
+MCH-1180, MILLING ,Elec,1384.86,81.18,6.69,29.63,No,F,Lab,High
+MCH-1307,drill,electrical,1562.28,95.8,2.67,33.56,Yes,,Workshop,Medium
+MCH-1068,CNC,E,1138.13,98.69,4.24,40.65,Yes,Working,,medium
+MCH-1010,milling,mech,1340.33,71.3,4.32,36.69, NO ,Working,Lab,Medium
+MCH-1381, LATHE , MECHANICAL ,1370.36,78.02,4.51,,No,F,Plant B, LOW 
+,drill, CIVIL ,1418.86,,4.64,45.8, NO ,, LAB , MEDIUM 
+MCH-1030,,C,1253.44,87.15,6.09,31.21, YES ,I,Lab,Medium
+MCH-1494,cnc,mechanical,1054.71,53.34,20.0,42.99,y,Failed,Plant B,medium
+MCH-1137, LATHE ,M,1674.91,76.15,5.61,27.41,Yes,F,plant a,Low
+MCH-1155,CNC, MECHANICAL ,1799.8,69.63,4.75,25.19,No,W,, LOW 
+MCH-1084,drill,civil,1135.96,79.82,4.93,39.83,No, FAILED ,,Low
+MCH-1117,Milling,electrical,,58.54,4.48,33.68, YES ,working,Workshop,
+MCH-1172, MILLING ,Electrical,1325.65,83.05,4.65,29.35,N,working,lab, MEDIUM 
+, Cnc ,E,1094.74,76.61,4.48,46.17,Y,F, PLANT A ,medium
+MCH-1331,CNC,Mechanical,1002.33,70.01,2.66,36.14, YES ,,Plant B, HIGH 
+MCH-1079,Milling,electrical,,105.94,3.52,36.52,no,W,workshop,medium
+MCH-1452, Cnc ,,1258.46,50.68,,46.4,No,I,workshop,Low
+MCH-1377,CNC,Civil,1148.43,41.12,6.09,43.09,n,Working,Plant B,High
+MCH-1253, MILLING ,Mechanical,1487.48,82.96,5.1,35.53,No,Working, LAB ,medium
+MCH-1249, Cnc ,Civil,985.21,66.04,20.0,,y,Failed, WORKSHOP ,High
+MCH-1340, LATHE ,Civil,1606.45,62.62,3.92,,N,Failed, LAB ,Medium
+MCH-1333,drill,Mechanical,1503.04,82.89,3.89,20.6,yes,failed,plant b, LOW 
+MCH-1009,milling,C,1129.4,63.13,4.78,43.11,No,Working,Workshop, MEDIUM 
+MCH-1278, DRILL ,mech,886.65,99.68,5.7,20.4,N, IDLE , LAB ,Low
+MCH-1068,CNC,E,1138.13,98.69,4.24,40.65,Yes,Working,,medium
+MCH-1417,CNC,C,1199.1,74.25,6.09,35.29,Yes, IDLE ,Lab,
+MCH-1203, Cnc ,mechanical,711.21,60.38,4.76,28.71,y,failed,lab, LOW 
+MCH-1393,lathe,M,935.05,60.2,2.72,33.52,Yes,Failed,plant b,Medium
+MCH-1305,drill,C,1164.48,62.78,5.44,34.61, NO ,Failed,Plant A,High
+MCH-1299, LATHE ,C,1135.29,77.52,5.45,, YES ,failed,plant b,low
+MCH-1347, Cnc ,C,1116.15,58.89,5.52,100.0,y,F, LAB ,high
+MCH-1055,Milling, MECHANICAL ,1012.79,80.22,4.51,41.55,Yes,Failed, PLANT B ,medium
+MCH-1388,drill,E,1336.37,61.88,1.56,25.18,No,working, LAB , MEDIUM 
+MCH-1408, LATHE ,Mechanical,1354.58,84.51,6.18,34.78,Yes,failed,Plant B,high
+MCH-1158,Drill,C,846.66,70.19,5.16,39.73,,idle,plant b,high
+MCH-1222,lathe,Civil,1030.87,91.24,,-10.0,y,failed,Lab, MEDIUM 
+MCH-1255, Cnc ,Civil,1424.39,52.23,,100.0,no, FAILED ,Plant A, HIGH 
+MCH-1153,Drill,C,1084.34,70.22,2.82,28.41, YES , WORKING ,Plant B,low
+MCH-1176,CNC,Elec,1361.33,76.84,3.33,52.01,N, WORKING ,Workshop,High
+MCH-1210,CNC,M,1604.91,150.0,5.44,53.31, YES , IDLE , PLANT B , MEDIUM 
+MCH-1289,Lathe, ELECTRICAL ,426.54,68.09,3.8,42.87,No, IDLE ,Plant B, MEDIUM 
+MCH-1076,CNC,Electrical,676.15,61.89,5.81,33.64,Y,failed,lab,High
+MCH-1447, MILLING ,mech,1057.76,71.2,,33.7,Yes,working,lab,medium
+MCH-1349,milling, CIVIL ,,83.13,6.1,36.76,no,,lab,medium
+MCH-1148, DRILL , ELECTRICAL ,1877.16,90.84,4.82,25.99, NO , WORKING ,plant a,High
+MCH-1446, MILLING ,mech,1008.64,73.02,5.15,39.97,no, IDLE , LAB , LOW 
+MCH-1073, Cnc , MECHANICAL ,1177.65,78.75,4.09,54.5,N,W,workshop, MEDIUM 
+MCH-1002,milling,civil,10000.0,79.03,5.4,42.08,yes,working,Workshop,Low
+MCH-1077, Cnc ,Mechanical,1985.01,86.98,2.79,36.2,no,W,Plant A,low
+MCH-1400,Lathe,Elec,1170.87,150.0,2.81,36.32,no,Working,Lab, MEDIUM 
+MCH-1495, Cnc ,Civil,1093.61,84.74,20.0,33.1,yes,W,Lab,low
+MCH-1487,cnc,E,832.52,74.72,4.72,35.74,no,failed, WORKSHOP , HIGH 
+MCH-1297, DRILL ,M,800.18,85.46,7.2,27.55,Y,Idle,plant b,High
+MCH-1063,Drill,Elec,1451.92,89.99,3.08,47.46,N,Working,Workshop,
+MCH-1483,drill,electrical,1614.87,71.29,3.01,34.56, YES , FAILED ,Plant A, MEDIUM 
+MCH-1281,Milling,mech,1386.84,65.62,7.18,36.39, NO ,I, PLANT B ,Low
+MCH-1070,drill,civil,1439.25,71.47,4.21,42.08, YES ,F,workshop,Medium
+MCH-1173, MILLING ,Civil,1083.21,62.81,5.78,34.66, NO , IDLE ,workshop,low
+MCH-1033,milling,mech,1220.7,83.46,4.91,34.43,,,lab, LOW 
+MCH-1072,lathe,Civil,1738.55,80.71,7.51,27.26,No,working,Workshop,medium
+MCH-1078,lathe,Elec,1070.76,70.1,5.05,43.56,Yes,,Plant A, MEDIUM 
+MCH-1000,Drill,civil,1345.53,67.2,4.12,28.74,y, FAILED , LAB ,High
+MCH-1011,drill,Electrical,1204.52,75.23,4.06,48.81,Y,idle, PLANT A ,Low
+MCH-1338, MILLING ,C,1451.31,77.98,5.89,17.07,,I,plant a,high
+MCH-1022, Cnc ,Mech,1087.6,83.91,5.46,27.32,y, FAILED , WORKSHOP ,low
+MCH-1478,Milling,Mechanical,991.37,66.39,4.76,23.17,yes,W, PLANT A ,High
+MCH-1490, LATHE ,mech,1037.22,,,39.78,, IDLE ,Lab,medium
+MCH-1104,Lathe,mech,1400.43,70.1,2.82,37.31, NO ,I,Workshop,medium
+MCH-1082,Milling,Elec,1754.09,70.88,1.74,34.1,yes,Working,workshop,low
+MCH-1185, DRILL ,elec,1125.79,,2.68,27.48, YES ,Idle,lab, MEDIUM 
+MCH-1140,cnc, MECHANICAL ,1094.36,89.05,4.37,21.43,N,failed,Plant B,Low
+MCH-1018,cnc,,1704.88,60.13,3.06,37.79,Yes,Idle,workshop, MEDIUM 
+MCH-1356,cnc,elec,1604.36,83.86,4.91,, YES ,Working, PLANT A ,Medium
+, LATHE ,Mechanical,935.44,94.51,5.44,36.41,no,W,Plant B, HIGH 
+MCH-1124,drill,Electrical,641.73,92.17,3.64,35.91, NO ,failed,Plant B, LOW 
+MCH-1101,Drill, ELECTRICAL ,1393.14,61.37,5.38,34.76,No, FAILED ,plant b,medium
+MCH-1039, MILLING ,Electrical,964.65,68.39,3.47,28.94,N, FAILED ,Plant A, HIGH 
+MCH-1470,,Mechanical,844.37,87.55,3.79,34.41,Yes,F,Workshop,Medium
+MCH-1046,Drill,Mech,1277.98,76.02,4.78,31.75,no,Working,lab,High
+MCH-1314,drill,Elec,1185.06,64.05,6.22,28.07,y,Working,plant b, HIGH 
+MCH-1448, MILLING ,civil,1060.65,74.12,4.54,40.61,Y,working, PLANT A , LOW 
+MCH-1365,cnc,C,628.65,84.81,3.05,44.98,Yes,failed,Plant B, LOW 
+MCH-1177,milling,Electrical,792.39,76.67,5.05,38.46,Yes,Idle,plant b,low
+MCH-1286, DRILL , ELECTRICAL ,972.11,69.53,4.36,40.3,yes,idle,workshop,High
+MCH-1346, LATHE , MECHANICAL ,614.25,75.6,3.8,25.35,no, FAILED ,Plant B,High
+MCH-1131,cnc,,935.74,68.42,4.63,41.31, YES , WORKING , PLANT B ,low
+MCH-1433,Milling,M,1230.64,,1.76,42.64,Y, FAILED ,workshop,High
+MCH-1456,drill,mechanical,1037.43,73.76,3.87,48.6, NO ,idle, PLANT B ,low
+MCH-1069,lathe, CIVIL ,516.61,70.76,4.12,42.44,no,failed,lab,low
+MCH-1357, MILLING ,Civil,1589.22,52.06,5.42,17.85,Yes,Working,Plant B,High
+MCH-1423, MILLING ,Elec,1537.7,71.16,5.0,38.91,no,I, PLANT A , HIGH 
+MCH-1334,Drill,mech,939.42,68.51,1.48,36.07,Y,working, WORKSHOP ,medium
+MCH-1227,cnc, CIVIL ,,87.62,4.22,34.36,No,Idle, PLANT B ,low
+MCH-1434, Cnc ,E,1365.32,74.9,,43.06, YES ,Failed,lab,Low
+MCH-1436,CNC,civil,1212.98,68.13,3.47,50.59,N,failed, PLANT B ,
+MCH-1208,Lathe,Civil,938.74,85.64,4.39,24.54, YES ,working,lab,High
+,drill, ELECTRICAL ,1399.12,67.47,7.26,24.68,y,idle, PLANT A ,medium
+MCH-1220,milling,,1928.95,50.84,3.47,34.76,Y, WORKING ,Lab, HIGH 
+MCH-1374, LATHE ,elec,1276.85,67.0,3.87,38.36,No,idle,lab, HIGH 
+MCH-1324,,mech,886.23,,3.75,28.17, YES ,W,Plant A,Medium
+MCH-1184,Lathe,Civil,1515.54,56.49,3.59,, YES ,,Plant A,medium
+MCH-1497, MILLING ,elec,1030.0,67.4,4.49,38.49,No,F,Workshop,Low
+MCH-1355,Lathe,mechanical,386.25,,3.65,44.13,No,failed,Lab,low
+MCH-1320,lathe,E,1312.38,55.49,3.42,26.33,yes,I,lab,Medium
+MCH-1195, DRILL ,Civil,1283.15,73.61,3.62,31.94,yes, WORKING ,Plant B, LOW 
+MCH-1335, LATHE ,Mech,1213.43,77.73,2.76,21.01,No,Failed, PLANT B ,
+MCH-1492,Milling,M,1339.12,72.61,7.03,41.83,Y,Idle,plant b, MEDIUM 
+MCH-1450,Drill,elec,1295.34,80.88,3.16,40.78,y,idle,plant b, LOW 
+MCH-1124,drill,Electrical,641.73,92.17,3.64,35.91, NO ,failed,Plant B, LOW 
+MCH-1086, MILLING , MECHANICAL ,1429.28,86.31,3.73,29.01,No,working, LAB ,high
+MCH-1431, Cnc ,E,1492.46,80.13,5.79,27.99,Y,failed, PLANT A , MEDIUM 
+MCH-1075,Milling, MECHANICAL ,1449.55,74.18,4.58,33.61,no,failed, LAB , LOW 
+,CNC,M,1391.67,84.76,5.18,34.89, NO , IDLE , WORKSHOP ,low
+MCH-1015,drill,civil,1513.59,61.59,4.86,36.51,No,I, WORKSHOP ,Medium
+MCH-1421, LATHE ,electrical,1405.08,71.11,-5.0,45.92,yes,failed,plant a, MEDIUM 
+MCH-1182,Drill, MECHANICAL ,925.43,80.06,4.18,41.15,n,W, LAB , LOW 
+MCH-1473, DRILL ,E,1403.03,67.83,4.59,40.58,N,failed,lab,low
+MCH-1019,lathe,Elec,1914.49,78.16,4.45,150.0,No,I, WORKSHOP ,Medium
+MCH-1397,Milling,mech,1215.09,57.59,4.3,33.13,no,W,workshop,low
+MCH-1056, DRILL ,elec,1320.47,80.18,6.38,14.81,y, IDLE , WORKSHOP ,low
+MCH-1361,Lathe,,1184.96,77.6,3.33,36.15, NO , IDLE ,plant b,High
+MCH-1342,Drill, MECHANICAL ,,68.18,1.64,36.38,no,failed, WORKSHOP ,low
+,milling,Mechanical,1363.4,79.43,7.66,52.24, NO , WORKING ,Workshop,Low
+MCH-1404,Drill,mech,1385.44,67.67,6.3,37.11, YES ,Idle,Workshop, MEDIUM 
+MCH-1025,cnc, CIVIL ,1117.92,74.59,4.79,20.15,y, IDLE , WORKSHOP ,high
+MCH-1261, LATHE ,Mechanical,1504.71,79.78,4.86,51.0, NO ,Idle,lab, HIGH 
+MCH-1042, DRILL ,E,849.07,61.15,3.32,35.48,Y,F, WORKSHOP ,low
+MCH-1450,Drill,elec,1295.34,80.88,3.16,40.78,y,idle,plant b, LOW 
+MCH-1271,Drill,C,797.19,80.7,4.05,40.26,No,Idle,,high
+MCH-1209,Milling,mech,716.41,97.46,4.11,36.53,y,Idle,Plant A, MEDIUM 
+MCH-1287,CNC,mechanical,1198.99,76.64,4.24,39.31, NO ,I, WORKSHOP , LOW 
+MCH-1126,lathe,,1406.05,60.94,5.76,39.12,Yes,I, WORKSHOP ,medium
+MCH-1414,Drill,Mechanical,1232.6,78.8,1.68,24.23,no,Working,Workshop,medium
+MCH-1031, DRILL ,,1210.69,82.42,4.8,40.03, YES , WORKING , PLANT A , HIGH 
+MCH-1113, LATHE ,mechanical,812.66,73.58,4.08,40.04,n,,plant b, LOW 
+MCH-1360, LATHE ,electrical,1505.67,92.74,5.76,15.52,Yes,Working,Lab, HIGH 
+MCH-1290,lathe,Mechanical,,91.72,5.5,29.75,No,failed,Plant B, LOW 
+MCH-1154,Lathe,Mech,1599.13,68.76,6.23,40.03, YES , WORKING , PLANT A ,
+MCH-1057,Milling,mech,1694.08,88.08,3.0,49.41,N,Idle, LAB ,medium
+MCH-1211, MILLING , MECHANICAL ,1101.11,74.65,5.18,22.55,no,I,plant a, LOW 
+MCH-1024, MILLING ,Mech,1012.43,77.96,3.47,38.76,n, IDLE ,Workshop, LOW 
+MCH-1017, Cnc ,Electrical,1176.97,81.06,3.68,38.89,N, IDLE ,plant a,Medium
+MCH-1245,cnc,Elec,1218.47,75.63,6.92,100.0, YES ,Failed, LAB , HIGH 
+MCH-1066, LATHE ,Civil,1348.97,92.32,6.65,29.74,n,Working,Lab,High
+MCH-1229,Lathe,Civil,1476.49,78.8,3.99,30.42, NO ,F,plant b,Low
+MCH-1225, Cnc ,M,1271.49,93.21,2.99,35.97,n, FAILED ,workshop,High
+MCH-1094, DRILL ,elec,1387.98,70.91,5.15,30.36, YES ,idle, LAB ,High
+MCH-1462,Lathe, CIVIL ,1125.52,73.77,4.27,12.44,y,Failed,Plant A,Medium
+MCH-1284, MILLING ,,1604.02,61.74,20.0,32.47,No,W, PLANT B ,low
+MCH-1023,lathe,mechanical,954.4,57.82,5.52,42.8,Yes,W,Lab, HIGH 
+MCH-1244,drill,,1203.9,,3.13,37.45,N,working, WORKSHOP ,medium
+MCH-1422,Drill,Electrical,,88.69,4.53,49.97,yes,W,lab,High
+MCH-1375, MILLING ,elec,1194.04,78.52,6.31,32.58, YES , IDLE , LAB ,Medium
+MCH-1005,Drill,E,956.11,100.64,2.51,,N,Idle,Plant A, HIGH 
+MCH-1116,cnc,C,1712.79,-20.0,4.12,40.38,yes,W, PLANT A ,High
+MCH-1045,,elec,1053.37,80.53,7.65,44.62,no,I, PLANT B ,medium
+MCH-1407,Milling,civil,1168.79,69.93,4.09,45.69,n,I, WORKSHOP ,Low
+MCH-1016, LATHE ,mech,1129.24,60.74,4.89,38.73,yes,F, LAB ,Low
+MCH-1484,cnc,Mechanical,1540.98,64.89,2.32,31.21, NO , WORKING , PLANT A ,low
+MCH-1370,cnc,Elec,405.82,84.12,5.6,16.34,no,failed, PLANT A , LOW 
+,drill,Mech,869.44,,4.07,41.31,No,Failed,Plant A,low
+MCH-1274,Lathe, CIVIL ,961.71,63.58,4.01,32.08,y,failed,plant a,Low
+MCH-1426,Drill,M,10000.0,79.58,3.49,34.07,Y,I, PLANT B ,
+MCH-1060,CNC,Mechanical,743.08,96.56,4.97,39.19, YES ,Working, LAB ,medium
+MCH-1110,Lathe, MECHANICAL ,1067.27,77.31,4.62,28.35, YES ,Idle,plant a,
+MCH-1329,Lathe,M,1177.27,56.78,4.87,28.99,y, FAILED ,workshop,high
+MCH-1272,lathe,Civil,1710.43,69.32,4.05,38.53,y, FAILED ,, LOW 
+MCH-1029, Cnc ,,1212.5,91.19,4.22,37.69,Y, WORKING ,,low
+MCH-1280,Drill,E,1289.19,69.53,5.18,33.55, NO ,W,workshop, HIGH 
+MCH-1411,drill,Civil,750.05,81.74,3.26,35.31, NO ,Failed,Workshop, LOW 
+MCH-1026,Lathe,Elec,1789.28,73.81,,43.77,yes,failed, WORKSHOP ,high
+MCH-1007, LATHE ,Elec,926.36,76.54,5.23,45.47,No, FAILED , WORKSHOP ,High
+MCH-1181, DRILL ,mech,1010.88,76.41,6.92,40.04,Y,Working,plant a, LOW 
+MCH-1472,Drill, CIVIL ,1431.13,73.74,3.69,33.03,n, IDLE , LAB ,Low
+MCH-1108,milling, MECHANICAL ,1428.85,91.6,5.59,17.68,Yes,Working, PLANT B , LOW 
+MCH-1037, MILLING ,electrical,1275.74,74.1,5.48,32.29,n,Failed,Workshop,High
+MCH-1157,cnc, CIVIL ,8000.0,82.72,5.63,49.7,no,Working, WORKSHOP , HIGH 
+MCH-1488, Cnc ,Mech,1226.69,98.64,6.14,31.85,no, IDLE , PLANT A ,high
+MCH-1118,Drill,Electrical,,93.12,5.56,37.98,No, FAILED ,plant a,Medium
+MCH-1114,Lathe,Mechanical,1117.79,66.06,5.37,44.2,Yes,I, PLANT B ,high
+MCH-1425,lathe,mechanical,985.18,82.94,2.76,26.47,yes,F,Plant B,high
+MCH-1175, MILLING ,Elec,870.19,76.97,5.47,49.18,Y,idle,lab,low
+MCH-1204,drill,elec,1232.96,200.0,2.62,38.64,no,Working, PLANT A ,low
+MCH-1369, DRILL ,mech,1450.82,101.29,3.52,49.74,Yes,idle,Plant A,medium
+MCH-1144,Milling,Civil,1078.12,82.07,2.98,36.85,N, IDLE , PLANT B ,Low
+MCH-1194,milling,Mechanical,841.72,84.01,4.19,36.33,N,I,workshop, MEDIUM 
+MCH-1383, DRILL ,Mechanical,1139.76,76.42,3.21,31.24,Y,F, PLANT B ,Medium
+MCH-1395,Milling,mech,1440.56,88.74,4.1,39.78,Y,Failed,lab,Low
+MCH-1376,Lathe,Mechanical,1392.27,84.51,6.1,39.64, NO ,F, LAB , HIGH 
+MCH-1486,Drill,Mechanical,1166.1,83.32,5.39,21.58,n, IDLE ,workshop,medium
+MCH-1238,Drill,civil,1443.77,75.58,4.79,38.26, YES , WORKING ,plant a, LOW 
+MCH-1464, LATHE , MECHANICAL ,902.65,150.0,3.67,50.72,n,F,Lab,high
+MCH-1141, LATHE ,Mechanical,1072.4,58.94,7.33,32.37,,Failed,Workshop, HIGH 
+MCH-1406,Drill, ELECTRICAL ,1075.24,69.07,4.41,38.79,y,F, LAB ,High
+MCH-1067,Lathe,Civil,1141.72,85.75,4.6,22.69,no,Working,lab,Low
+MCH-1231,lathe,M,1485.45,70.18,5.8,41.08,, WORKING , PLANT B , HIGH 
+MCH-1168,Milling,mech,1019.21,,4.14,37.38,yes, WORKING ,workshop,High
+MCH-1188,CNC, CIVIL ,1452.16,83.02,1.86,43.98,no, FAILED , LAB ,Low
+MCH-1237,,Electrical,1244.7,77.78,4.14,38.21,yes,Working, WORKSHOP ,high
+MCH-1390,lathe,mech,722.61,61.69,4.28,40.41, NO ,Idle, PLANT B , LOW 
+MCH-1311,drill,E,1239.88,68.98,4.37,41.86, YES , FAILED , PLANT B , HIGH 
+MCH-1193,drill,E,1293.89,67.15,3.89,48.96,,F,Lab,high
+MCH-1081,lathe,Elec,955.56,,3.91,36.21,y,idle,plant b,Medium
+MCH-1109, LATHE ,Mechanical,1391.39,87.76,6.21,45.71, YES , FAILED ,Plant B, LOW 
+MCH-1262,Milling, ELECTRICAL ,1011.81,82.4,4.84,29.15,Y,Working,, MEDIUM 
+MCH-1145,Drill, ELECTRICAL ,1278.16,84.7,3.21,43.78,No,working,Lab, HIGH 
+MCH-1092,drill,mechanical,1799.1,84.52,4.42,39.4,n,working,Workshop, HIGH 
+MCH-1152, LATHE ,,10000.0,76.49,3.91,44.95,N,Working,Workshop,low
+MCH-1352,cnc,Elec,1607.06,91.9,4.42,40.13,N, IDLE ,workshop,medium
+MCH-1410, DRILL ,Civil,1228.96,83.77,5.04,38.11,N,Working, PLANT A ,
+MCH-1277, DRILL ,M,839.95,71.39,5.56,48.62,No,idle,Lab, LOW 
+MCH-1083,CNC,Elec,1279.79,60.88,4.94,40.13,,I,plant b,Medium
+,drill,,1156.64,52.15,2.94,43.89,No,F,lab,medium
+MCH-1165, Cnc ,elec,919.05,75.92,4.19,41.31, NO ,W,plant a,high
+MCH-1163,milling, ELECTRICAL ,1263.8,77.93,5.28,36.44,y,,Plant B,low
+,Milling,Civil,1003.47,84.48,2.84,34.87, NO ,I,lab, LOW 
+MCH-1250,milling, CIVIL ,1406.65,69.33,3.91,31.08,n,Idle,plant a,Medium
+MCH-1074, Cnc ,mechanical,1369.9,-20.0,4.13,38.84,y,Failed, LAB ,low
+MCH-1468,Milling, ELECTRICAL ,1555.92,64.23,6.5,43.48,no, FAILED , WORKSHOP ,high
+MCH-1234,Milling,Elec,968.84,78.9,4.58,39.21,Yes, WORKING ,plant a,low
+MCH-1498,cnc,elec,1549.05,77.11,2.84,61.08, YES , WORKING , WORKSHOP ,High
+MCH-1119,Milling,civil,1080.49,83.85,3.67,30.3,,I,, LOW 
+MCH-1291,Lathe,civil,1294.26,84.23,3.84,28.66,Y,Failed,plant a, HIGH 
+MCH-1432,Milling,Mechanical,1129.36,61.12,3.93,,y,W,workshop,high
+MCH-1455,Drill,E,1366.82,72.24,3.08,26.06,No,Failed, PLANT B ,High
+MCH-1367, LATHE ,Mechanical,1616.58,76.2,5.8,58.39,Y,,workshop, MEDIUM 
+MCH-1416,CNC,electrical,1250.9,61.83,5.02,28.62,no,Idle,Lab,high
+MCH-1247,lathe,E,929.84,78.95,5.12,39.37, YES ,Idle, WORKSHOP ,high
+MCH-1265,CNC,M,1341.72,90.1,3.13,31.62,Y,idle, LAB ,high
+MCH-1268, DRILL ,Elec,1194.03,81.93,3.36,44.01,Yes, IDLE ,Plant B,medium
+MCH-1312,CNC,mech,1355.96,81.31,3.32,33.61, YES ,W, LAB ,Medium
+MCH-1398,Lathe,mech,1273.05,67.91,5.84,44.9, NO ,I,Plant B,Medium
+MCH-1009,milling,C,1129.4,63.13,4.78,43.11,No,Working,Workshop, MEDIUM 
+MCH-1036, MILLING ,C,1734.22,60.27,4.91,, NO ,failed, PLANT B ,Low
+MCH-1196,cnc,M,984.51,71.36,3.53,38.6, NO ,failed, LAB ,low
+MCH-1139, LATHE ,elec,1416.23,61.95,5.17,30.59,Yes,,plant b,high
+MCH-1388,drill,E,1336.37,61.88,1.56,25.18,No,working, LAB , MEDIUM 
+MCH-1438, Cnc ,elec,1245.41,82.32,3.21,41.22, NO ,failed,Workshop, HIGH 
+MCH-1301, LATHE , ELECTRICAL ,1542.92,61.9,25.0,44.71,y,W, PLANT A , MEDIUM 
+MCH-1418,Lathe,mechanical,1173.87,,5.97,38.12,Yes,F,lab,high
+MCH-1059,lathe, MECHANICAL ,1795.84,72.95,5.31,26.73, YES ,working,Lab,Low
+MCH-1469,cnc,M,1129.09,57.21,6.37,39.1,Yes,idle,Workshop,high
+MCH-1248, Cnc ,electrical,1269.28,69.19,5.02,42.16,Yes,I,Lab,Low
+MCH-1111,drill,C,1337.61,51.75,4.68,-10.0,n, FAILED , PLANT B , MEDIUM 
+MCH-1089,cnc,Mech,694.54,82.57,5.56,30.56,Yes,Working,plant b, MEDIUM 
+MCH-1461, LATHE ,civil,1015.49,87.28,3.06,37.38,no,Idle,lab,low
+MCH-1266,Drill,mech,1249.92,66.43,2.92,44.96,Yes,Working,plant b, LOW 
+MCH-1374, LATHE ,elec,1276.85,67.0,3.87,38.36,No,idle,lab, HIGH 
+MCH-1150,Milling,E,2152.33,71.78,4.95,19.9,N,failed, WORKSHOP ,medium
+MCH-1396,lathe,Electrical,1282.2,69.02,3.61,29.61,no, WORKING , PLANT A ,High
+, LATHE ,C,1320.07,86.83,5.82,22.26,no,failed,Workshop,
+MCH-1325, DRILL , ELECTRICAL ,665.83,78.78,2.64,27.61,no,failed,,low
+MCH-1198, LATHE ,civil,998.26,71.8,5.76,22.43,Y,W,Lab,Low
+MCH-1302,,elec,1074.39,58.68,4.92,35.51, YES ,idle,Workshop,medium
+MCH-1146,Drill, MECHANICAL ,526.56,85.95,3.77,33.47,N, IDLE ,Plant B,Medium
+MCH-1408, LATHE ,Mechanical,1354.58,84.51,6.18,34.78,Yes,failed,Plant B,high
+MCH-1147,milling,E,1402.74,73.39,6.46,29.47, NO ,idle, LAB , HIGH 
+MCH-1317,,Elec,684.14,73.11,5.83,33.7,N, WORKING ,Workshop,Low
+MCH-1296,Drill,M,10000.0,58.51,5.17,23.75, YES , FAILED ,lab,high
+MCH-1123, DRILL ,Mechanical,1653.24,58.74,4.21,36.23,no,failed,Plant B,High
+MCH-1382,lathe, CIVIL ,958.19,81.58,5.04,33.36,yes,idle,, MEDIUM 
+MCH-1096, MILLING ,electrical,1916.96,90.69,4.86,38.06,yes,Failed, PLANT A , LOW 
+MCH-1143,cnc,E,1752.28,53.46,5.23,32.31,, IDLE ,plant b, HIGH 
+MCH-1239,milling, MECHANICAL ,635.79,82.7,3.95,39.23,n,I,Lab,High
+MCH-1321,lathe,mechanical,885.35,68.71,3.38,49.51,n,I,Plant A,medium
+MCH-1097, MILLING ,Mech,1018.68,59.56,,28.57,N,Working,Plant B,High
+MCH-1471,cnc,electrical,1080.33,76.88,1.98,33.06,no,Idle,plant a,Low
+MCH-1122,Drill,E,502.09,66.26,5.89,28.53,y, FAILED , PLANT B ,high
+MCH-1183,Lathe,Electrical,1273.83,84.9,3.66,46.58, YES ,Idle,Plant A,High
+MCH-1202,milling, ELECTRICAL ,1883.0,86.09,3.03,43.28,n,working,lab,medium
+MCH-1246,CNC,Mech,692.02,78.29,6.4,38.71,No,working,Lab,medium
+, LATHE ,Mech,1289.33,61.43,6.18,42.96, YES ,I,Plant B,Medium
+MCH-1073, Cnc , MECHANICAL ,1177.65,78.75,4.09,54.5,N,W,workshop, MEDIUM 
+MCH-1364, MILLING ,mechanical,1633.25,,5.48,38.89,yes, WORKING ,plant a, LOW 
+MCH-1310,Lathe,electrical,1362.3,76.96,3.16,54.38,n,idle, WORKSHOP ,Medium
+MCH-1412, MILLING ,Mech,1389.43,92.15,,24.3,y,W, PLANT A , MEDIUM 
+MCH-1496, DRILL ,civil,645.97,69.89,4.7,43.44,N,W, PLANT B ,Low
+MCH-1125, MILLING ,Civil,1499.08,90.38,3.92,32.51,n,,Plant B, HIGH 
+MCH-1489,Drill,electrical,1549.77,79.21,3.5,46.76,Yes, WORKING , PLANT B ,Medium
+MCH-1223,lathe,Mech,,78.25,,34.1,y, IDLE ,workshop,High
+, LATHE ,Mech,1289.33,61.43,6.18,42.96, YES ,I,Plant B,Medium
+,Lathe, CIVIL ,899.81,76.71,5.91,37.48,n,working, WORKSHOP , HIGH 
+MCH-1129,Drill, ELECTRICAL ,1629.74,72.0,3.19,35.81,n,failed, PLANT A ,High
+MCH-1437,Milling,civil,1509.14,70.42,4.61,30.53, NO ,Failed,workshop,High
+MCH-1298, DRILL , MECHANICAL ,2028.23,76.69,3.89,34.13,y,Working,,
+MCH-1451,CNC, MECHANICAL ,1011.15,80.09,5.4,27.84,n,Failed,plant b,Medium
+MCH-1392,Drill,mech,1126.48,74.21,4.29,43.07,n,,Plant B,
+MCH-1402,milling, MECHANICAL ,1541.45,90.21,,,N, WORKING , PLANT A ,low
+MCH-1368, MILLING ,elec,10000.0,67.78,4.73,37.45,yes,Working, PLANT A ,Medium
+MCH-1304, Cnc ,Elec,1311.48,60.63,3.03,30.16,,idle, LAB , HIGH 
+MCH-1294,cnc,Mechanical,1473.41,85.43,4.07,35.74, YES ,working,Workshop,Low
+,Lathe, ELECTRICAL ,718.38,70.88,3.13,35.05,Yes,working,Workshop,Low
+MCH-1354, MILLING ,civil,1606.99,75.26,6.28,40.9,n, WORKING , PLANT B , HIGH 
+MCH-1112, LATHE ,Mech,1396.02,67.96,3.94,38.14, NO , IDLE ,plant a, LOW 
+MCH-1179,Drill, CIVIL ,,77.79,4.96,50.85,yes, IDLE ,Workshop, HIGH 
+MCH-1318, LATHE ,electrical,1285.07,73.56,4.06,43.86,Y,W,workshop, LOW 
+MCH-1424,,Elec,751.85,92.49,2.38,37.29,n,Idle, PLANT B ,Low
+MCH-1341, Cnc ,civil,1508.59,75.25,5.43,38.93,yes, IDLE ,lab,High
+MCH-1104,Lathe,mech,1400.43,70.1,2.82,37.31, NO ,I,Workshop,medium
+MCH-1373,cnc,M,1498.76,84.32,3.42,19.41,Y, IDLE ,plant b,high
+MCH-1233, MILLING ,elec,547.7,74.05,3.82,27.04,n,idle,Plant B,High
+MCH-1406,Drill, ELECTRICAL ,1075.24,69.07,4.41,38.79,y,F, LAB ,High
+MCH-1322,lathe,E,564.19,66.75,4.92,39.73,N,Failed,plant b,High
+MCH-1164, LATHE ,Mech,1460.35,64.34,6.46,22.58,N,I,Lab, LOW 
+MCH-1136,, ELECTRICAL ,1343.87,80.88,4.19,42.31,,Working,Plant B,medium
+MCH-1197,Lathe,Electrical,1471.77,82.53,5.62,36.59,N,failed, PLANT A ,High
+MCH-1258, MILLING , ELECTRICAL ,1101.2,88.25,6.25,34.94,no,F,Plant B,low
+MCH-1232,,Electrical,1566.66,61.02,5.38,45.89,yes,failed, WORKSHOP ,High
+MCH-1115,milling,Electrical,1382.43,73.6,4.29,39.59,yes, WORKING ,Plant B,high
+MCH-1120, DRILL ,C,1275.06,77.68,4.42,32.25,yes,Working, PLANT B ,medium
+MCH-1361,Lathe,,1184.96,77.6,3.33,36.15, NO , IDLE ,plant b,High
+MCH-1224, MILLING ,Mech,1093.04,76.79,3.87,22.92,No,F,Plant A,
+MCH-1441, MILLING ,C,1805.07,87.06,2.33,27.18,no,Failed,Plant B,low
+MCH-1348,drill,mech,1307.26,69.49,4.66,32.8,y, IDLE ,Workshop,High
+MCH-1127,Lathe, ELECTRICAL ,498.12,69.47,6.94,39.72,no,Working,Workshop, HIGH 
+MCH-1285,Milling,Mech,1238.04,82.53,4.16,,yes,working,Plant B, LOW 
+MCH-1428, LATHE ,,1352.02,84.35,3.18,31.79,No, WORKING ,Lab,Medium
+MCH-1107,drill,C,1349.19,88.88,4.38,37.62,Yes,Idle, WORKSHOP , LOW 
+MCH-1384,Milling,mech,1286.09,71.26,4.75,35.22,No,Idle, PLANT A ,High
+MCH-1336,Lathe,Civil,1585.36,83.13,7.48,41.2,Yes,Idle, WORKSHOP ,high
+MCH-1133, MILLING ,civil,1353.78,69.1,3.43,35.66,n,Failed, WORKSHOP , MEDIUM 
+MCH-1377,CNC,Civil,1148.43,41.12,6.09,43.09,n,Working,Plant B,High
+MCH-1044,cnc,C,1288.1,84.19,6.47,36.38,N,W,,low
+MCH-1481, Cnc ,Mech,978.04,,4.41,42.14,N,Idle, PLANT A , MEDIUM 
+MCH-1065,drill,E,708.6,70.4,4.19,41.5,y,Idle,plant a,medium
+MCH-1283,Drill, MECHANICAL ,1361.87,68.57,7.01,33.78, NO ,,Plant B, HIGH 
+MCH-1085,Drill,mechanical,1241.55,70.8,3.81,,yes,Failed,Plant B,low
+MCH-1242,Lathe,mechanical,1458.59,67.83,3.56,46.89,Yes,I, LAB , MEDIUM 
+MCH-1186,milling,elec,1180.36,78.42,3.88,35.17,No,F, LAB ,high
+MCH-1399,drill,mech,1478.43,83.54,4.66,25.71,y, WORKING ,workshop, HIGH 
+MCH-1159,Drill,mech,995.92,50.45,3.98,50.93, YES , WORKING , PLANT A ,Medium
+MCH-1012,cnc,Mech,790.3,68.5,3.51,34.01,Yes, IDLE ,plant b,Low
+MCH-1035,Milling,Mech,965.9,75.48,3.75,44.89,Y, IDLE ,plant b,medium
+MCH-1028,Milling, MECHANICAL ,832.18,65.63,3.07,29.27,,idle,Plant B,Medium
+MCH-1170,cnc,C,1011.77,67.79,1.94,36.2,No, IDLE ,Workshop, HIGH 
+MCH-1142,Lathe,Mech,1184.47,80.04,3.49,31.46,y,failed,lab,
+MCH-1415, DRILL ,Mechanical,,53.26,4.9,38.0,y, WORKING ,, MEDIUM 
+MCH-1353,Lathe,electrical,1092.17,93.93,3.79,26.09,No, IDLE ,lab,High
+MCH-1221,Lathe, ELECTRICAL ,1784.92,69.67,4.94,,n,F, LAB ,Low
+MCH-1095, MILLING ,Civil,,75.77,3.37,28.36,Y,idle,plant b,High
+MCH-1051,CNC,E,566.79,90.24,5.44,38.25,n, FAILED , PLANT A ,high
+MCH-1240,drill,Civil,1242.96,66.71,5.53,26.54,no, FAILED , WORKSHOP ,low
+MCH-1386,Milling,Electrical,641.6,75.49,5.17,100.0, NO , IDLE ,lab,Low
+,lathe,mechanical,1153.79,69.69,5.69,34.46,N,Working, PLANT B , LOW 
+MCH-1394,milling, MECHANICAL ,1005.43,81.46,5.76,23.55,,I, PLANT B ,
+MCH-1178,Milling,civil,1619.15,70.98,6.4,41.72,yes,Idle,Plant B,low
+MCH-1041,CNC,Mechanical,1395.32,75.92,5.92,29.42,n, WORKING , LAB , MEDIUM 
+MCH-1454, LATHE ,C,1187.51,59.91,4.85,40.17,yes,, WORKSHOP ,Medium
+MCH-1403, Cnc ,Mechanical,,88.48,1.91,41.84, YES ,Idle,Lab,High
+MCH-1206,CNC,mechanical,1026.51,83.75,7.55,35.86,Y,failed, PLANT A ,high
+MCH-1282, LATHE ,Mech,1485.05,-20.0,3.57,42.03,no,Failed,Plant B,low
+MCH-1358, LATHE ,mech,1470.68,89.76,5.51,33.54,no, IDLE , PLANT A ,Low
+MCH-1254,milling, MECHANICAL ,1268.18,79.77,5.54,28.24,n, IDLE ,plant a,Low
+MCH-1429, DRILL ,elec,1139.79,70.06,4.46,49.97, NO , IDLE , LAB , LOW 
+MCH-1004,cnc,mech,1683.54,63.37,4.86,35.63,n,Failed,plant a,Low
+MCH-1256, LATHE ,E,1501.53,77.47,3.79,42.07,y,working, PLANT A ,low
+MCH-1467,Drill,Mech,1256.92,,25.0,40.2, YES ,F, PLANT B ,low
+MCH-1100, DRILL ,,1335.45,66.12,6.52,15.6,no,Idle,Lab, MEDIUM 
+MCH-1226,Drill,E,1029.68,72.29,5.08,41.59,n,F, WORKSHOP ,High
+MCH-1444,,,1530.5,77.91,3.98,36.14, NO , WORKING ,Lab, HIGH 
+MCH-1213,lathe,C,,78.12,,150.0,No, FAILED ,plant a,High
+MCH-1439, Cnc , ELECTRICAL ,,62.62,4.9,55.19, NO ,I,lab,medium
+MCH-1171, Cnc ,,1051.38,79.84,4.46,40.09,No,I,plant b,Medium
+MCH-1098, DRILL , ELECTRICAL ,1136.04,88.17,5.36,52.93,n,failed,Plant B,Low
+MCH-1292, MILLING , CIVIL ,1072.74,56.32,5.29,40.97,n, WORKING , PLANT B ,Low
+MCH-1215,Lathe,Mechanical,1639.62,81.98,3.85,,,I, PLANT B , MEDIUM 
+MCH-1061, MILLING ,Mechanical,859.24,86.72,3.45,21.09,no,Idle, LAB , MEDIUM 
+MCH-1047,cnc,electrical,812.69,72.26,4.78,23.94,y,W,lab,Low
+MCH-1032,Lathe,electrical,1439.91,84.4,5.15,25.67,Y, IDLE ,lab,low
+MCH-1267,CNC,M,907.21,64.42,3.8,19.67, NO ,Idle, LAB ,High
+MCH-1327,,C,1680.37,80.23,3.94,28.41,yes,I, PLANT B ,Medium
+MCH-1200, MILLING ,electrical,1333.62,84.8,1.19,34.19,N,Working,workshop,Medium
+MCH-1465, MILLING , CIVIL ,1246.32,69.57,5.05,39.32, NO ,working,lab, LOW 
+MCH-1027, MILLING ,Elec,1140.83,63.22,4.75,50.04,no,I, PLANT A , LOW 
+MCH-1405,Milling,civil,1048.89,67.57,5.05,32.12,Y, WORKING ,lab, HIGH 
+MCH-1230, LATHE ,E,1219.09,62.83,,39.28,N, WORKING , PLANT B ,medium
+MCH-1260,CNC,E,1057.34,64.41,4.26,11.79,No, FAILED , PLANT B , MEDIUM 
+MCH-1378,cnc,Mechanical,1192.72,73.92,4.78,23.09,yes,Failed,Plant B, LOW 
+MCH-1288, MILLING , CIVIL ,1179.31,70.65,4.6,35.9,Yes, WORKING ,Plant A, HIGH 
+MCH-1162,Drill,E,1428.58,53.78,3.15,45.1, YES , WORKING ,lab, HIGH 
+MCH-1391, Cnc , CIVIL ,1390.99,77.78,3.58,33.9, NO ,Working, LAB ,high
+MCH-1442,cnc, CIVIL ,1322.82,71.93,3.88,23.44, NO ,F, WORKSHOP ,Medium
+,Lathe,Civil,1491.02,67.58,25.0,46.3,Yes,,plant a,high
+MCH-1062, MILLING ,electrical,1267.8,73.99,4.0,29.44,No,,Plant B,High
+, Cnc ,C,1516.32,63.55,4.67,32.8,no,Working,,Low
+MCH-1128,Drill, MECHANICAL ,513.28,79.33,2.92,,y,W, PLANT A ,High
+MCH-1499,Lathe,,921.2,80.12,5.66,34.58,no, FAILED ,,low
+MCH-1008,Drill,Elec,1499.13,73.41,2.95,30.77,no,failed, WORKSHOP ,low
+MCH-1326,CNC,Mech,1430.39,68.24,4.63,32.13, NO , IDLE , PLANT A ,low
+MCH-1485,Lathe,Elec,1062.91,74.33,6.82,45.61,Yes,idle,Plant B,Low
+MCH-1064, MILLING ,elec,1196.63,91.86,5.68,39.45,No, IDLE , PLANT B , MEDIUM 
+MCH-1300, LATHE ,Electrical,1103.02,83.1,2.55,29.78,No,Failed,workshop, HIGH 
+MCH-1014,,civil,1049.03,73.38,6.58,30.09, YES , FAILED ,Workshop,low
+MCH-1156,CNC,Elec,1415.43,92.16,7.11,49.17,N,failed, PLANT A ,high
+MCH-1040,Drill,mechanical,1341.55,85.23,5.02,31.25,y, IDLE ,plant a,Medium
+MCH-1379,Drill,mechanical,1033.43,74.31,5.6,43.12,y, FAILED , WORKSHOP ,High
+MCH-1479,Lathe,mech,1187.53,66.2,,25.95,N,Working,Plant A,High
+MCH-1420, MILLING , CIVIL ,1613.48,69.33,6.32,40.94, YES ,Idle, PLANT B ,Medium
+MCH-1216,cnc,M,1290.93,106.42,,15.99,no,failed,Plant B,medium
+MCH-1409,lathe, MECHANICAL ,1558.25,79.25,8.2,32.86,no,failed,workshop, LOW 
+MCH-1279,lathe,elec,1133.28,56.08,6.97,28.91, NO ,Working, PLANT B ,Medium
+MCH-1453,CNC,M,1152.4,74.03,6.01,40.58,Y,working, WORKSHOP ,high
+MCH-1449,cnc,mechanical,914.9,76.53,2.91,35.54,Y,idle,plant b,Medium
+MCH-1337,Lathe,E,1406.71,68.14,3.66,23.84,, FAILED , PLANT B ,medium
+MCH-1236,Drill, MECHANICAL ,1971.41,95.49,3.95,,yes,W,lab, LOW 
+MCH-1207,Lathe,mech,926.83,,,38.29,Yes,failed,Lab, MEDIUM 
+MCH-1212,Drill,electrical,1065.59,63.12,5.7,34.54,N,W,Plant A,high
+MCH-1295,milling,mech,,69.8,5.45,,Yes,F,lab,low
+MCH-1476,Lathe,Elec,1425.57,76.74,4.52,47.76,y,F, WORKSHOP ,low
+MCH-1251,Lathe, ELECTRICAL ,-500.0,80.28,4.86,38.75,,Failed,,medium
+MCH-1194,milling,Mechanical,841.72,84.01,4.19,36.33,N,I,workshop, MEDIUM 
+MCH-1477,, MECHANICAL ,1493.07,-20.0,5.28,48.07, NO ,, PLANT B , MEDIUM 
+MCH-1303,drill,E,1636.48,90.81,6.17,45.48,No,F, PLANT B , MEDIUM 
+MCH-1350,milling, ELECTRICAL ,1142.17,79.49,4.73,33.36,N,idle,Workshop,High
+MCH-1269,Lathe,E,1300.09,79.58,25.0,32.81,y,F,Workshop, LOW 
+MCH-1201,drill,Elec,1204.26,61.65,5.78,,n,F,plant a,Low
+MCH-1161,CNC, MECHANICAL ,1018.48,80.03,4.24,41.15,N,failed,plant a,Medium
+MCH-1043, LATHE ,C,702.27,63.93,6.28,32.26, NO , WORKING ,Lab,Medium
+MCH-1217,Lathe,Mech,1549.95,75.33,4.45,39.79, YES ,Failed, PLANT B ,high
+MCH-1401, DRILL ,Elec,1216.3,65.78,5.06,34.68, NO , WORKING ,Lab,high
+MCH-1190, LATHE , ELECTRICAL ,1066.96,72.38,4.35,33.79,,Failed,Lab,High
+MCH-1309,milling,E,1329.69,84.65,6.55,17.34,no, IDLE ,Plant A,high
+MCH-1259,milling, CIVIL ,1170.95,79.22,3.88,39.92,no,idle,workshop, HIGH 
+MCH-1105, MILLING , ELECTRICAL ,1143.24,81.23,1.13,28.33, NO ,idle,Plant B,High
+MCH-1053, MILLING ,Mechanical,807.7,73.28,5.97,33.51,no,F,lab, MEDIUM 
+MCH-1389,drill,Mechanical,1423.21,59.37,6.37,31.52,Y,working, WORKSHOP ,high
+MCH-1001,CNC,civil,581.24,81.4,4.5,26.36,yes, WORKING , LAB ,
+MCH-1460,Milling,mechanical,,82.93,3.24,37.09,yes,I,Plant B, MEDIUM 
+MCH-1394,milling, MECHANICAL ,1005.43,81.46,5.76,23.55,,I, PLANT B ,
+MCH-1049,Drill,,1262.01,83.8,5.46,39.67,n,Idle,, MEDIUM 
+MCH-1419,drill,E,1483.62,73.98,4.63,54.63,n,idle,lab, LOW 
+MCH-1080, MILLING ,Civil,1392.17,73.24,5.16,41.87, NO ,Failed,Plant B,Low
+MCH-1205, DRILL ,Elec,1538.89,95.28,6.06,33.82,n,I, LAB , LOW 
+MCH-1034,,Civil,1430.62,150.0,3.47,42.85,Yes, IDLE ,plant b,Medium
+MCH-1430,Milling,mechanical,928.19,63.06,4.0,150.0,n,failed,Plant A, LOW 
+MCH-1263, LATHE ,electrical,1575.5,72.46,5.4,36.94,n,Idle, WORKSHOP , MEDIUM 
+, Cnc ,M,1190.71,63.06,3.97,29.22,yes,working,Plant A, MEDIUM 
+MCH-1493, LATHE ,mech,1373.35,67.21,3.1,31.89,n, IDLE , PLANT B ,
+MCH-1366, Cnc , CIVIL ,1252.63,82.12,5.21,35.43,yes,, PLANT B ,low
+MCH-1091,cnc,mech,558.36,90.8,3.85,38.28, YES ,,Lab,High
+MCH-1339,milling,Civil,1610.4,85.02,4.65,32.65,No,Working,plant b, HIGH 
+MCH-1495, Cnc ,Civil,1093.61,84.74,20.0,33.1,yes,W,Lab,low
+MCH-1052, DRILL ,Mechanical,1602.93,78.72,4.37,45.41,n,idle,plant b,high
+MCH-1345, Cnc ,mechanical,1039.68,63.09,2.89,42.68, NO ,Working,Plant A,High
+MCH-1264, LATHE ,Mechanical,1089.91,78.17,4.04,21.36,y, IDLE ,plant a,low
+MCH-1241,milling,Civil,1493.49,76.63,4.3,29.0,yes,idle,plant a,Medium
+MCH-1013,CNC,Mechanical,1351.23,84.37,5.59,32.15,no, WORKING ,Plant B,medium
+MCH-1315,CNC,E,10000.0,82.33,4.17,40.16,n,failed,lab, HIGH 
+MCH-1088,drill,Electrical,1464.58,88.84,5.43,35.63,Yes,working, LAB ,low
+MCH-1387, LATHE ,M,1110.08,72.69,5.6,31.03, NO ,W,lab, HIGH 
+MCH-1273,drill,Civil,1226.31,79.32,4.48,28.08, YES ,idle,,low
+MCH-1166, MILLING ,mech,937.34,75.64,5.63,31.23,yes,Working,plant a, MEDIUM 
+MCH-1328,CNC,,960.91,59.44,4.27,40.64,,F,Workshop, HIGH 
+,drill, CIVIL ,1418.86,,4.64,45.8, NO ,, LAB , MEDIUM 
+MCH-1134,drill,Mech,1196.18,73.37,3.22,40.27,Yes,W,Plant B,high
+MCH-1306,Lathe,C,1132.5,64.78,4.42,37.95,yes,idle,Workshop, HIGH 
+MCH-1155,CNC, MECHANICAL ,1799.8,69.63,4.75,25.19,No,W,, LOW 
+MCH-1319,,Elec,1115.82,69.71,3.9,27.74, YES ,I,lab, HIGH 
+MCH-1243, Cnc ,E,1387.02,90.59,5.23,33.24,No,F,workshop, HIGH 
+MCH-1054,lathe,Civil,1972.0,76.46,3.21,51.42,,Idle,Lab, LOW 
+MCH-1363,,Mechanical,1589.45,70.5,5.14,37.4,No, IDLE ,Plant A, MEDIUM 
+MCH-1050,lathe, MECHANICAL ,1095.06,89.76,5.85,40.42,Yes, FAILED ,plant a, MEDIUM 
+MCH-1480,lathe,Civil,1806.12,84.62,2.19,32.84,No,Idle,Plant B, HIGH 
+MCH-1174, MILLING ,mech,829.52,74.48,5.45,41.79,Y,Failed,Plant A,low
+MCH-1445,cnc, CIVIL ,1219.09,67.69,5.72,30.99,n,F, PLANT B ,Low
+, DRILL ,E,1188.45,71.02,3.26,39.14,Y,Idle,plant b, LOW 
+MCH-1030,,C,1253.44,87.15,6.09,31.21, YES ,I,Lab,Medium
+MCH-1463,drill,elec,1021.53,75.94,20.0,39.66,No, IDLE ,Workshop,High
+MCH-1187, DRILL ,mechanical,8000.0,63.88,5.95,38.02, NO ,Working,Plant A,
+MCH-1475,cnc,Electrical,1012.59,66.52,6.86,32.03,n, WORKING ,Lab,low
+MCH-1169, DRILL ,Electrical,1590.55,,3.52,39.53, NO ,failed,,medium
+MCH-1058,cnc,E,1643.83,96.16,3.69,28.86,No,F,lab, HIGH 
+MCH-1474, MILLING ,civil,1355.59,75.3,4.07,23.74,no,W, WORKSHOP , HIGH 
+MCH-1048, DRILL ,E,731.85,77.11,5.49,150.0,Y,idle,Plant A,High
+MCH-1344, Cnc ,M,1231.04,59.64,3.91,40.7,yes,Working,,high
+MCH-1235, Cnc ,Elec,1012.79,63.9,5.75,34.03,n,F,lab,high
+MCH-1252, DRILL ,,1610.21,73.56,3.39,46.1,no,Failed,Workshop, MEDIUM 
+MCH-1021,,mech,1113.86,65.05,2.37,,y,failed,Lab,High
+MCH-1313, Cnc ,electrical,1164.5,59.43,3.94,30.58,y,working,plant a,high
+MCH-1459, MILLING ,mechanical,1302.93,77.59,5.53,32.42,No,F, PLANT B ,low
+MCH-1160,milling,mech,696.16,59.56,3.19,37.85,yes,working,plant b,Low
+MCH-1276, MILLING ,C,1385.22,80.03,5.15,38.93,yes,F,plant a,high
+MCH-1443,Lathe, CIVIL ,1391.39,,3.69,46.44, NO , FAILED , LAB ,medium
+MCH-1191,Drill,Elec,1224.8,69.92,3.45,38.33,n,I,Workshop, MEDIUM 
+MCH-1385, Cnc ,C,574.43,81.33,6.52,35.81,n, IDLE , PLANT B , LOW 
+MCH-1293,cnc, CIVIL ,1006.14,55.26,6.33,22.0, YES ,failed, PLANT A , LOW 
+MCH-1413,Milling,civil,1936.15,64.41,5.02,36.91,Y,working, LAB , LOW 
+MCH-1491, MILLING ,mechanical,1463.13,65.92,5.65,30.31, NO ,Working,lab,medium
+MCH-1343, Cnc ,Civil,,63.26,2.77,26.53,No,idle,workshop, MEDIUM 
+MCH-1257,CNC,civil,1047.77,97.5,,33.26,Y, WORKING , LAB , HIGH 
+MCH-1308,CNC,M,1269.15,79.93,4.72,42.62,Y,W, LAB ,low
+MCH-1149,Milling,Electrical,919.91,98.08,3.79,31.25,Yes, IDLE ,Lab, MEDIUM 
+MCH-1130,drill,civil,1564.42,55.81,4.3,26.34,Yes,F, PLANT B , MEDIUM 
+MCH-1151,,civil,1254.67,150.0,4.54,29.2,No, FAILED ,Lab, HIGH 
+MCH-1359,CNC,Electrical,,85.84,3.1,19.28,Y,F,Plant A,low
+MCH-1099,Lathe,mech,1247.86,79.39,6.51,31.72,no, WORKING , PLANT A , HIGH 
+MCH-1372,Lathe, ELECTRICAL ,1134.57,69.84,2.49,33.55,No,I, PLANT A , LOW 
+MCH-1087, DRILL , ELECTRICAL ,1203.24,72.25,2.93,37.73,No, IDLE , PLANT B , MEDIUM 
+MCH-1458,lathe,mechanical,1670.19,74.7,5.35,40.82,no,failed,Plant B, MEDIUM 
+MCH-1330,cnc, CIVIL ,1107.66,51.64,1.5,25.63,y,Failed,lab, LOW 
+MCH-1214, LATHE ,Civil,769.89,87.69,4.91,37.41,n,failed, LAB ,High
+MCH-1466,Milling,mechanical,1133.64,67.31,5.05,27.34, NO ,failed, LAB , HIGH 
+MCH-1121, MILLING ,mech,1441.72,67.86,4.79,50.72,Yes, FAILED ,Plant B, LOW 
+MCH-1020,drill,M,1435.81,79.45,3.33,33.22,No,Failed,Lab,
+,CNC,mechanical,1243.56,54.73,,36.67,N,failed,Workshop,High
+MCH-1106,,electrical,1373.79,70.24,5.33,32.71,N,Failed,Plant B,High
+MCH-1270,drill,Civil,1180.71,85.29,6.07,38.9,No,F,workshop,Low
+MCH-1435,Lathe,mech,1211.66,97.18,,18.95,y,working,Plant B, MEDIUM 
+MCH-1102, DRILL ,Mech,1405.19,68.28,3.8,34.42, YES ,Idle,plant b,High
